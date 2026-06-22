@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Sistema Interno</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <h2>Acesso Restrito</h2>
+        <p class="login-subtitle">Área de dashboards e gestão pessoal.</p>
+        
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Usuário</label>
+                <input type="text" id="username" placeholder="Digite seu usuário" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" placeholder="Digite sua senha" required>
+            </div>
+            
+            <p id="errorMessage" class="error-msg"></p>
+            
+            <button type="submit" class="btn btn-login">Entrar no Sistema</button>
+        </form>
+        
+        <div class="back-link">
+            <a href="index.html">← Voltar para o Portfólio</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            // Impede a página de recarregar
+            event.preventDefault(); 
+            
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            const errorMsg = document.getElementById('errorMessage');
+
+            // VALIDAÇÃO DE USUÁRIO E SENHA
+            if (user === 'williantsalikis' && pass === 'F74m3ng0') {
+                errorMsg.style.display = 'none';
+                // Redireciona para o dashboard
+                window.location.href = 'dashboard.html';
+            } else {
+                errorMsg.textContent = 'Usuário ou senha incorretos!';
+                errorMsg.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>
