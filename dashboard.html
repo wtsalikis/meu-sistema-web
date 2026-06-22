@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Quartel General</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+    
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2>Meu Sistema</h2>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="active">Visão Geral</a>
+            <a href="#">Trilha de Estudos</a>
+            <a href="#">Gestão Automotiva</a>
+            <a href="#">Fantasma FC</a>
+            <a href="#">Base de Conhecimento</a>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="index.html" class="logout-btn">Sair</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <h2>Bem-vindo de volta, Willian!</h2>
+            <p>Resumo das suas atividades e interesses de hoje.</p>
+        </header>
+
+        <div class="dashboard-grid">
+            
+            <div class="widget">
+                <h3>Acessos Rápidos</h3>
+                <div class="quick-links">
+                    <button class="action-btn">Controladora UniFi</button>
+                    <button class="action-btn">Servidor Laragon (Local)</button>
+                    <button class="action-btn">Painel MikroTik</button>
+                    <button class="action-btn">HeidiSQL / Banco de Dados</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3>Foco de Estudos: Dev & Infra</h3>
+                <ul class="study-list">
+                    <li><input type="checkbox" checked> Finalizar aulas de JavaScript</li>
+                    <li><input type="checkbox" checked> Modelar tabelas SQL do sistema</li>
+                    <li><input type="checkbox"> Configurar Ubuntu Server no Hyper-V</li>
+                    <li><input type="checkbox"> Revisar documentação do modelo GLPI</li>
+                </ul>
+            </div>
+
+            <div class="widget">
+                <h3>Radar Esportivo</h3>
+                <div class="sports-panel">
+                    <div class="team-card">
+                        <h4>Fantasma FC</h4>
+                        <p>Status: Revisar escalação para o próximo jogo.</p>
+                    </div>
+                    <div class="team-card">
+                        <h4>Futebol Profissional</h4>
+                        <p>Últimas notícias: Santos e Operário Ferroviário.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3>Gestão Automotiva (Manutenções)</h3>
+                <table class="garage-table">
+                    <tr>
+                        <th>Veículo</th>
+                        <th>Última Ação</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Astra 2.0</td>
+                        <td>Troca coxim do motor / Sensor MAP</td>
+                        <td><span class="badge badge-ok">Em dia</span></td>
+                    </tr>
+                    <tr>
+                        <td>Fusca 1600 (1985)</td>
+                        <td>Cabo do acelerador / Filtro de combustível</td>
+                        <td><span class="badge badge-pending">Revisão Pendente</span></td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

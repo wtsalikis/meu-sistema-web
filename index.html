@@ -3,44 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Willian Tsalikis | Portfólio Profissional</title>
+    <title>Willian Tsalikis | Especialista em Infraestrutura</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
-        <header>
+        <header class="profile-header">
+            <div class="profile-pic-placeholder">WT</div> 
             <h1>Willian Henrique Tsalikis</h1>
-            <p class="subtitle">Analista de Suporte | Especialista em Infraestrutura | Supervisão de TI</p>
+            <p class="subtitle">Analista de TI | Infraestrutura, Redes & Virtualização</p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/willian-tsalikis-980693217/" target="_blank">LinkedIn</a>
+                <a href="mailto:whtpg96@gmail.com">whtpg96@gmail.com</a>
+                <span>(42) 99162-1571</span>
+            </div>
         </header>
 
-        <section class="about">
-            <h2>Perfil Profissional</h2>
-            <p>Profissional de Tecnologia da Informação focado em garantir a estabilidade, segurança e evolução dos ambientes corporativos. Tenho experiência prática em virtualização, gerência de redes e suporte avançado, sempre buscando construir soluções sistêmicas (como bases de conhecimento) para otimizar o atendimento a usuários e a rotina da equipe técnica.</p>
+        <section class="about section-box">
+            <h2>Resumo Profissional</h2>
+            <p>Profissional de TI com sólida experiência em suporte técnico, infraestrutura de redes e virtualização. Especialista em administração de ativos MikroTik e ambientes Hyper-V. Atualmente expandindo competências para o desenvolvimento de sistemas (Full Stack), com foco na criação de ferramentas de automação e gestão de chamados (modelo GLPI). Perfil proativo, voltado para a estabilidade de ambientes críticos e otimização de processos tecnológicos.</p>
         </section>
 
-        <section class="projects">
-            <h2>Experiência Técnica & Projetos</h2>
+        <section class="experience section-box">
+            <h2>Experiência Profissional</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Ago 2025 - Atual</div>
+                <div class="timeline-content">
+                    <h3>Analista de TI <span>@ Grupo Philus</span></h3>
+                    <p>Administração estratégica de ambientes críticos, garantindo alta disponibilidade e segurança. Configuração de roteadores, switches, implementação de VPNs, gestão de certificados e servidores virtualizados (Hyper-V). Foco em otimização de performance e resolução de problemas complexos de conectividade.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Nov 2023 - Jul 2025</div>
+                <div class="timeline-content">
+                    <h3>Assistente de TI <span>@ Grupo Philus</span></h3>
+                    <p>Implantação e melhorias da infraestrutura, prevenindo falhas de segurança e realizando os atendimentos corriqueiros do setor.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Set 2021 - Ago 2023</div>
+                <div class="timeline-content">
+                    <h3>Técnico de Suporte <span>@ PLSS Soluções em TI</span></h3>
+                    <p>Atendimento a chamados, implantação de melhorias para resolução raiz de problemas. Auxílio à equipe de projetos na implantação de novos clientes e suporte dedicado a empresas do grupo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="education section-box">
+            <h2>Educação & Competências</h2>
             <div class="cards">
                 <div class="card">
-                    <h3>Virtualização & Redes</h3>
-                    <p>Implementação e gestão de instâncias virtuais, como o deploy de <strong>Ubuntu Server via Hyper-V</strong> para hospedagem de controladoras <strong>UniFi</strong>. Administração de redes com <strong>MikroTik</strong>, incluindo configuração de VPNs L2TP e gestão de certificados.</p>
+                    <h3>Formação Acadêmica</h3>
+                    <p><strong>Estácio de Sá</strong><br>Redes de Computadores (Cursando 3º Semestre)</p>
                 </div>
                 <div class="card">
-                    <h3>Desenvolvimento & Ferramentas</h3>
-                    <p>Criação de um sistema web local para suporte e gestão de base de conhecimento (inspirado no modelo <strong>GLPI</strong>). Desenvolvimento da aplicação utilizando HTML, JavaScript e estruturação do banco de dados relacional via <strong>HeidiSQL</strong> e servidor <strong>Laragon</strong>.</p>
-                </div>
-                <div class="card">
-                    <h3>Projetos Pessoais & Liderança</h3>
-                    <p>Além da TI, atuo na gestão e criação de conteúdo para esportes amadores (como o <strong>Fantasma FC</strong>) e realizo planejamento e execução de projetos de manutenção automotiva focados em mecânica clássica e performance (Astra 2.0 e Fusca 1600).</p>
+                    <h3>Hard Skills</h3>
+                    <ul class="skills-list">
+                        <li>MikroTik & Redes</li>
+                        <li>Hyper-V & Máquinas Virtuais</li>
+                        <li>Ubuntu Server & UniFi</li>
+                        <li>Desenvolvimento (HTML, JS, SQL)</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
         <footer>
-            <p>Deseja acessar os painéis de gestão interna?</p>
-            <br>
-            <a href="login.html" class="btn">Acessar Área Restrita</a>
+            <a href="login.html" class="btn">Acesso ao Dashboard (Restrito)</a>
         </footer>
     </div>
 </body>
